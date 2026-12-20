@@ -1,0 +1,270 @@
+{
+  "triton": "3277063a6660954e0e59563f28a77677c12a65d7",
+  "llvm": "b010a18d2b648cab83c83967ff26b8fde11acdc6",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "ptxas": "12.9.86",
+  "grid": [
+    32,
+    1,
+    1
+  ],
+  "options": {
+    "num_warps": 4,
+    "enable_fp_fusion": false,
+    "enable_reflect_ftz": false
+  },
+  "launches_per_process": 5,
+  "processes": 2,
+  "ir": {
+    "tf32x3": {
+      "reference": "d7af33a341e535a63c7ddf79eb136af34542829f9ff906b8d672c4e780d86695",
+      "candidate": "d5a5884c99c36488a66284979d3575577805bc627ea993d317e7a574f9aea91c"
+    },
+    "ieee": {
+      "reference": "8711f09f2bafed904fd22253f4573ab6e00c6cf3ae441b89f73c59095f9371fa",
+      "candidate": "5aa1676b53eff67b9b81fd25c8af9404967e8e8d94621e2c6132a97c6a6a1617"
+    }
+  },
+  "inputs": {
+    "0": [
+      "1ef5c04ef856d442a7a992199721d0c114e65fce21c00a7e7f6803c68e209d4b",
+      "b7d2c6398a146f775590e66334e3b9769ba544172d5030d5b49cd15b4daad96d"
+    ],
+    "11": [
+      "60f880470ab2363bafd5a7547ee9abda7eba39a2788ef894560d395275aacc11",
+      "99e29e79241fa95d8319e7c4a1053a11b7c35ac1cdb86fcb7a6b54b2a20349e6"
+    ],
+    "23": [
+      "1768f146893786001cc682719f0249104ed84570321d2fc4ee0f1b850492ebee",
+      "8dc2e305c2f66638e8472d86baabc2ec32f31700a6020ed12db171adbcca6d2b"
+    ],
+    "37": [
+      "54409875012bda33ae9fe0697a223b69050d92fa4fc4b0b3a28b8a01e33d29c5",
+      "ce62d79365226f43423ab69dedc8a23ba06c757b80e88e4514dd744495c600af"
+    ],
+    "53": [
+      "65a209f7d77fe652bd5f1c7836af797fe09cbf7ce08bf71f6cfa8f20345dee1f",
+      "163eba8939c161f16a014a3fcc1fd847322c4fdd86e3a9b6c633cef75a713b87"
+    ],
+    "71": [
+      "2805489dc8c8488cd0a5b21e14c12783489d65709bdc8324dc1e8441dc216db7",
+      "47d6f917000b10e664bc4fc4c82ad7b8818fcf437a3c6a5ce24d5612e950c87d"
+    ],
+    "89": [
+      "7393bb68986818136110b4106a06d7530d16869c335c9837d07d2d509bd08ec9",
+      "360a08c1c99498616187f3bce20400a4096f1c580b1f1901790a30341498cd57"
+    ],
+    "107": [
+      "01749be12eb91273bc0ffbd6060bfa9372c8f48e7703f9ffee00f3de562a5b6b",
+      "bab2b6b270af443aa2eef7483ef7a13ca39ae4162e8c4daa1f435e1704e59d93"
+    ],
+    "127": [
+      "ef204818fa072b62f31f78137c6dacb15672be8f770838518428c5aad65af459",
+      "c89e0f491eaae58ca85095fa8e2070ab2501b689629a8450627974d9b8b7cdd6"
+    ]
+  },
+  "outputs": {
+    "tf32x3": {
+      "0": {
+        "different": 0,
+        "hashes": [
+          "0037c307505bc9f29f685bd72c029d13e36bbc3a6d1272b2585d3a60fcae1bb6",
+          "0037c307505bc9f29f685bd72c029d13e36bbc3a6d1272b2585d3a60fcae1bb6"
+        ],
+        "first_bits": [
+          "00000000",
+          "00000000"
+        ]
+      },
+      "11": {
+        "different": 0,
+        "hashes": [
+          "2cc111556f9feb30fabc6c3c180c2f0eb4439c820c08b8fe61d8c7a174043d38",
+          "2cc111556f9feb30fabc6c3c180c2f0eb4439c820c08b8fe61d8c7a174043d38"
+        ],
+        "mae": [
+          2.806940657846459e-07,
+          2.806940657846459e-07
+        ]
+      },
+      "23": {
+        "different": 0,
+        "hashes": [
+          "b3fa0c75d92c053e7c52089560098da96649dad1a7560dafed264286c119d2ba",
+          "b3fa0c75d92c053e7c52089560098da96649dad1a7560dafed264286c119d2ba"
+        ],
+        "mae": [
+          2.8094946628225177e-07,
+          2.8094946628225177e-07
+        ]
+      },
+      "37": {
+        "different": 0,
+        "hashes": [
+          "bed1056c9f26ac45ccd047ce333edce0e4944d481db8226b317eaee6b598d434",
+          "bed1056c9f26ac45ccd047ce333edce0e4944d481db8226b317eaee6b598d434"
+        ],
+        "mae": [
+          2.778023609777178e-07,
+          2.778023609777178e-07
+        ]
+      },
+      "53": {
+        "different": 0,
+        "hashes": [
+          "d6345304c8ec44f7e021a5d5ff356a32064852aeb5088bdfe2ad73988be68781",
+          "d6345304c8ec44f7e021a5d5ff356a32064852aeb5088bdfe2ad73988be68781"
+        ],
+        "mae": [
+          2.795085843950975e-07,
+          2.795085843950975e-07
+        ]
+      },
+      "71": {
+        "different": 0,
+        "hashes": [
+          "14fe04951d2d8705ca2fcb444f5dc18b8784d91f3c10790a2df3f66297f038a8",
+          "14fe04951d2d8705ca2fcb444f5dc18b8784d91f3c10790a2df3f66297f038a8"
+        ],
+        "mae": [
+          2.7910309929001405e-07,
+          2.7910309929001405e-07
+        ]
+      },
+      "89": {
+        "different": 0,
+        "hashes": [
+          "56030690c8856697b0a59d2a4727885971fe19f98b5cfd9732505f458bf1c4cc",
+          "56030690c8856697b0a59d2a4727885971fe19f98b5cfd9732505f458bf1c4cc"
+        ],
+        "mae": [
+          2.752859623299313e-07,
+          2.752859623299313e-07
+        ]
+      },
+      "107": {
+        "different": 0,
+        "hashes": [
+          "d20daca3b1aa9faecd584ea60218e55aa6ae5784f901c8537d992e3d7ea97b0e",
+          "d20daca3b1aa9faecd584ea60218e55aa6ae5784f901c8537d992e3d7ea97b0e"
+        ],
+        "mae": [
+          2.7575977026697143e-07,
+          2.7575977026697143e-07
+        ]
+      },
+      "127": {
+        "different": 0,
+        "hashes": [
+          "f505c06ae35b68df934e92cbadf481487f59cf5cb2e08a7f235c468f84e89c4c",
+          "f505c06ae35b68df934e92cbadf481487f59cf5cb2e08a7f235c468f84e89c4c"
+        ],
+        "mae": [
+          2.7975027338465003e-07,
+          2.7975027338465003e-07
+        ]
+      }
+    },
+    "ieee": {
+      "0": {
+        "different": 1,
+        "hashes": [
+          "0037c307505bc9f29f685bd72c029d13e36bbc3a6d1272b2585d3a60fcae1bb6",
+          "456604dab0d276eccf08b1ed08d7f90c5feabb44c495cdb1abf2d40bed5a88c8"
+        ],
+        "first_bits": [
+          "00000000",
+          "33000000"
+        ]
+      },
+      "11": {
+        "different": 26481,
+        "hashes": [
+          "8d2a7cdd73099b0f05569970b5d5eafc102d2ef8a05e3feb5ce7170df63feb4b",
+          "9edca52af5c1151b054ad7528f9f7347c59851f334829c34845241d0e3019330"
+        ],
+        "mae": [
+          2.85632858616392e-07,
+          6.013825714697676e-07
+        ]
+      },
+      "23": {
+        "different": 26469,
+        "hashes": [
+          "dc68de7b63306a6b6aa3f9c9f2eeee2a50cb4d9e560e611fc0104f0423e7aff2",
+          "fcb16a1c04133708dc9cc53df5ea4622a2b7a21cdc82adf0d4877a23d7ab9062"
+        ],
+        "mae": [
+          2.835135107169957e-07,
+          5.954215482350257e-07
+        ]
+      },
+      "37": {
+        "different": 26362,
+        "hashes": [
+          "36b735d74f346c593be83077982b1dc912263f4cc8b7a10e67a92e8b3f4df407",
+          "06d0dfb47a3e42273511263ddb87f8f28ca27961ea6c0d0c36a4c869f3a8e433"
+        ],
+        "mae": [
+          2.8109194179773953e-07,
+          5.853839975013228e-07
+        ]
+      },
+      "53": {
+        "different": 26605,
+        "hashes": [
+          "fa7ee9ef1a80ad0393b7c51b02b7f2413a12278819c451741bcb4b334893f252",
+          "08d32a1b7f94da9fd7916e109083d8e76220d0f44c699745a9b82bbcfa5596e5"
+        ],
+        "mae": [
+          2.8259339357138023e-07,
+          5.943491583947833e-07
+        ]
+      },
+      "71": {
+        "different": 26420,
+        "hashes": [
+          "f6e4c9416f6903c74f548ff431f51825ca563cd1f002abcff09625dfb396d4fe",
+          "2480ccb2b328f5f2ec65ddd6c46ccb3ef022bfed97fd53c4387e2d8624083e1d"
+        ],
+        "mae": [
+          2.8487209327088654e-07,
+          5.942481353953597e-07
+        ]
+      },
+      "89": {
+        "different": 26453,
+        "hashes": [
+          "835fba12df035cff654bc6ac6d06c06ea52118ae43dfca9378abed664f30236e",
+          "776012755aeb1c4653fe47f6fffa79b41b671b80359a3002537e4eb772d03ccc"
+        ],
+        "mae": [
+          2.827888147388929e-07,
+          5.89515302891375e-07
+        ]
+      },
+      "107": {
+        "different": 26430,
+        "hashes": [
+          "940c356e1bd2f19fc1365f5673f63345dabff283be783070ebd8840c4da9009d",
+          "73272b88b327730d5620250c8ec300919bef242b5ecaed5fd27d0a4a21a60465"
+        ],
+        "mae": [
+          2.825355720434931e-07,
+          5.882230670768943e-07
+        ]
+      },
+      "127": {
+        "different": 26454,
+        "hashes": [
+          "488e645eb663a075ca72dd544eacfdd9b09bbdcda48454e22ea7e7b3a576a175",
+          "45054a03c8c322fc91e28fcf0016d43240880e1e2567e010e5f4f658b69cc5c4"
+        ],
+        "mae": [
+          2.830447300805339e-07,
+          5.966812958766422e-07
+        ]
+      }
+    }
+  }
+}
